@@ -1,0 +1,4460 @@
+[
+  {
+    "id": "inicio",
+    "role": "Público e atleta",
+    "title": "O esporte nos une.",
+    "sub": "Uma década de histórias, rivalidades e conquistas.",
+    "kind": "home"
+  },
+  {
+    "id": "calendario",
+    "role": "Público e atleta",
+    "title": "Calendário oficial",
+    "sub": "Escolha a cidade, edição e acompanhe toda a programação.",
+    "kind": "calendar"
+  },
+  {
+    "id": "edicao",
+    "role": "Público e atleta",
+    "title": "Intermed Pedro Juan Caballero",
+    "sub": "Edição demonstrativa · 2027",
+    "kind": "edition"
+  },
+  {
+    "id": "modalidades",
+    "role": "Público e atleta",
+    "title": "Modalidades",
+    "sub": "Escolha sua modalidade para acompanhar os jogos, tabelas e atletas.",
+    "kind": "sports"
+  },
+  {
+    "id": "modalidade-0",
+    "role": "Público e atleta",
+    "title": "Futebol society",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 0
+  },
+  {
+    "id": "modalidade-1",
+    "role": "Público e atleta",
+    "title": "Futsal",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 1
+  },
+  {
+    "id": "modalidade-2",
+    "role": "Público e atleta",
+    "title": "Vôlei",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 2
+  },
+  {
+    "id": "modalidade-3",
+    "role": "Público e atleta",
+    "title": "Basquete",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 3
+  },
+  {
+    "id": "modalidade-4",
+    "role": "Público e atleta",
+    "title": "Handebol",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 4
+  },
+  {
+    "id": "modalidade-5",
+    "role": "Público e atleta",
+    "title": "Natação",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 5
+  },
+  {
+    "id": "modalidade-6",
+    "role": "Público e atleta",
+    "title": "Beach tennis",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 6
+  },
+  {
+    "id": "modalidade-7",
+    "role": "Público e atleta",
+    "title": "Atletismo",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 7
+  },
+  {
+    "id": "modalidade-8",
+    "role": "Público e atleta",
+    "title": "Jogos etílicos",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 8
+  },
+  {
+    "id": "modalidade-9",
+    "role": "Público e atleta",
+    "title": "Xadrez",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 9
+  },
+  {
+    "id": "modalidade-10",
+    "role": "Público e atleta",
+    "title": "Cheers",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 10
+  },
+  {
+    "id": "modalidade-11",
+    "role": "Público e atleta",
+    "title": "Bateria",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 11
+  },
+  {
+    "id": "modalidade-12",
+    "role": "Público e atleta",
+    "title": "Torcida",
+    "sub": "Partidas, classificação, participantes e resultados da modalidade.",
+    "kind": "sport",
+    "sport": 12
+  },
+  {
+    "id": "etilico-0",
+    "role": "Público e atleta",
+    "title": "Sinuca",
+    "sub": "Submodalidade de jogos etílicos · regras e resultados.",
+    "kind": "sport",
+    "sport": 8,
+    "subsport": "Sinuca"
+  },
+  {
+    "id": "etilico-1",
+    "role": "Público e atleta",
+    "title": "Truco",
+    "sub": "Submodalidade de jogos etílicos · regras e resultados.",
+    "kind": "sport",
+    "sport": 8,
+    "subsport": "Truco"
+  },
+  {
+    "id": "etilico-2",
+    "role": "Público e atleta",
+    "title": "Beer pong",
+    "sub": "Submodalidade de jogos etílicos · regras e resultados.",
+    "kind": "sport",
+    "sport": 8,
+    "subsport": "Beer pong"
+  },
+  {
+    "id": "ao-vivo",
+    "role": "Público e atleta",
+    "title": "Central ao vivo",
+    "sub": "Acompanhe todos os confrontos em tempo real.",
+    "kind": "live"
+  },
+  {
+    "id": "partida",
+    "role": "Público e atleta",
+    "title": "UP × UCP",
+    "sub": "Futsal masculino · Fase de grupos · Quadra 01",
+    "kind": "match"
+  },
+  {
+    "id": "classificacao",
+    "role": "Público e atleta",
+    "title": "Classificação geral",
+    "sub": "Pontuação das faculdades conforme regulamento da edição.",
+    "kind": "ranking"
+  },
+  {
+    "id": "chaveamento",
+    "role": "Público e atleta",
+    "title": "Chaveamento",
+    "sub": "Futsal masculino · Fase eliminatória",
+    "kind": "bracket"
+  },
+  {
+    "id": "ranking-atletas",
+    "role": "Público e atleta",
+    "title": "Ranking de atletas",
+    "sub": "Desempenho individual · masculino e feminino · por modalidade.",
+    "kind": "athletes"
+  },
+  {
+    "id": "faculdades",
+    "role": "Público e atleta",
+    "title": "Faculdades participantes",
+    "sub": "Conheça as delegações e seus históricos.",
+    "kind": "schools"
+  },
+  {
+    "id": "faculdade-perfil",
+    "role": "Público e atleta",
+    "title": "Universidad del Pacífico",
+    "sub": "Perfil esportivo da faculdade · exemplo demonstrativo.",
+    "kind": "school"
+  },
+  {
+    "id": "perfil-atleta",
+    "role": "Público e atleta",
+    "title": "Meu perfil esportivo",
+    "sub": "Histórico e estatísticas integradas às súmulas oficiais.",
+    "kind": "athlete"
+  },
+  {
+    "id": "conquistas",
+    "role": "Público e atleta",
+    "title": "Minhas conquistas",
+    "sub": "Medalhas, recordes e metas desbloqueadas automaticamente.",
+    "kind": "achievements"
+  },
+  {
+    "id": "carteira",
+    "role": "Público e atleta",
+    "title": "Minha Intermed",
+    "sub": "Credenciais, ingressos, compras e benefícios em um só lugar.",
+    "kind": "wallet"
+  },
+  {
+    "id": "carteirinha",
+    "role": "Público e atleta",
+    "title": "Carteirinha digital",
+    "sub": "Apresente a credencial para acesso e benefícios.",
+    "kind": "credential"
+  },
+  {
+    "id": "cadastro",
+    "role": "Público e atleta",
+    "title": "Crie sua conta",
+    "sub": "Uma conta permanente para todas as edições.",
+    "kind": "register",
+    "fields": [
+      [
+        "Nome completo",
+        "text"
+      ],
+      [
+        "E-mail",
+        "email"
+      ],
+      [
+        "Telefone",
+        "tel"
+      ],
+      [
+        "Data de nascimento",
+        "date"
+      ],
+      [
+        "Senha",
+        "password"
+      ],
+      [
+        "Confirmar senha",
+        "password"
+      ],
+      [
+        "Idioma",
+        "select:Português|Español"
+      ]
+    ],
+    "actions": [
+      [
+        "Criar conta",
+        "perfil-documentos"
+      ]
+    ]
+  },
+  {
+    "id": "login",
+    "role": "Público e atleta",
+    "title": "Entre na sua conta",
+    "sub": "Acesse sua carteira e acompanhe o evento.",
+    "kind": "auth",
+    "fields": [
+      [
+        "E-mail",
+        "email"
+      ],
+      [
+        "Senha",
+        "password"
+      ]
+    ],
+    "actions": [
+      [
+        "Entrar",
+        "carteira"
+      ],
+      [
+        "Criar conta",
+        "cadastro"
+      ]
+    ]
+  },
+  {
+    "id": "perfil-documentos",
+    "role": "Público e atleta",
+    "title": "Dados e documentação",
+    "sub": "Envie seus documentos para validação de elegibilidade.",
+    "kind": "athregister",
+    "fields": [
+      [
+        "Foto de perfil",
+        "file"
+      ],
+      [
+        "Documento de identidade",
+        "file"
+      ],
+      [
+        "Comprovante de matrícula",
+        "file"
+      ],
+      [
+        "Faculdade",
+        "select:Selecione|UP|UCP|UPE"
+      ],
+      [
+        "Curso e período",
+        "text"
+      ],
+      [
+        "Número de documento",
+        "text"
+      ]
+    ],
+    "actions": [
+      [
+        "Enviar para análise",
+        "carteira"
+      ]
+    ]
+  },
+  {
+    "id": "festas",
+    "role": "Público e atleta",
+    "title": "Festas e atrações",
+    "sub": "Escolha a festa e compre seu ingresso.",
+    "kind": "parties"
+  },
+  {
+    "id": "festa-detalhe",
+    "role": "Público e atleta",
+    "title": "Festa de abertura",
+    "sub": "Ingressos por lote · benefícios de atleta aplicados na compra.",
+    "kind": "party"
+  },
+  {
+    "id": "checkout",
+    "role": "Público e atleta",
+    "title": "Finalizar compra",
+    "sub": "Revise o pedido e selecione a forma de pagamento.",
+    "kind": "checkout"
+  },
+  {
+    "id": "ingressos",
+    "role": "Público e atleta",
+    "title": "Meus ingressos",
+    "sub": "Todos os ingressos e cortesias vinculados à sua conta.",
+    "kind": "tickets"
+  },
+  {
+    "id": "ingresso-qr",
+    "role": "Público e atleta",
+    "title": "Ingresso digital",
+    "sub": "Apresente na entrada da festa.",
+    "kind": "ticket"
+  },
+  {
+    "id": "bar",
+    "role": "Público e atleta",
+    "title": "Bar digital",
+    "sub": "Escolha os produtos e faça seu pedido pelo celular.",
+    "kind": "bar"
+  },
+  {
+    "id": "carrinho",
+    "role": "Público e atleta",
+    "title": "Meu carrinho",
+    "sub": "Retirada no balcão ou entrega em área autorizada.",
+    "kind": "cart"
+  },
+  {
+    "id": "pedido",
+    "role": "Público e atleta",
+    "title": "Acompanhar pedido",
+    "sub": "Status, local de retirada e credencial de entrega.",
+    "kind": "order"
+  },
+  {
+    "id": "loja",
+    "role": "Público e atleta",
+    "title": "Loja oficial",
+    "sub": "Produtos oficiais do Intermed e da edição.",
+    "kind": "store"
+  },
+  {
+    "id": "mapa",
+    "role": "Público e atleta",
+    "title": "Mapa do evento",
+    "sub": "Encontre quadras, festas, bares e alojamentos.",
+    "kind": "map"
+  },
+  {
+    "id": "alojamento",
+    "role": "Público e atleta",
+    "title": "Meu alojamento",
+    "sub": "Credencial, regras e informações da sua delegação.",
+    "kind": "lodging"
+  },
+  {
+    "id": "votacao",
+    "role": "Público e atleta",
+    "title": "Votações oficiais",
+    "sub": "Melhor torcida, bateria e cheers · um voto por categoria.",
+    "kind": "vote"
+  },
+  {
+    "id": "bolao",
+    "role": "Público e atleta",
+    "title": "Bolão Intermed",
+    "sub": "Palpites gratuitos e classificação entre estudantes.",
+    "kind": "pool"
+  },
+  {
+    "id": "fantasy",
+    "role": "Público e atleta",
+    "title": "Intermed Fantasy",
+    "sub": "Monte uma equipe virtual · módulo futuro, sem apostas.",
+    "kind": "fantasy"
+  },
+  {
+    "id": "historico",
+    "role": "Público e atleta",
+    "title": "10 anos de Intermed",
+    "sub": "História, campeões e recordes oficiais por edição.",
+    "kind": "history"
+  },
+  {
+    "id": "retrospectiva",
+    "role": "Público e atleta",
+    "title": "Sua retrospectiva",
+    "sub": "Compartilhe sua jornada esportiva.",
+    "kind": "recap"
+  },
+  {
+    "id": "noticias",
+    "role": "Público e atleta",
+    "title": "Notícias e comunicados",
+    "sub": "Atualizações oficiais do evento.",
+    "kind": "news"
+  },
+  {
+    "id": "notificacoes",
+    "role": "Público e atleta",
+    "title": "Notificações",
+    "sub": "Seus jogos, pedidos e avisos importantes.",
+    "kind": "notifications"
+  },
+  {
+    "id": "achados",
+    "role": "Público e atleta",
+    "title": "Achados e perdidos",
+    "sub": "Itens registrados pela organização · retirada no atendimento.",
+    "kind": "lost"
+  },
+  {
+    "id": "patrocinadores",
+    "role": "Público e atleta",
+    "title": "Patrocinadores oficiais",
+    "sub": "Marcas que fazem parte desta edição.",
+    "kind": "sponsors"
+  },
+  {
+    "id": "patrocinar",
+    "role": "Público e atleta",
+    "title": "Seja um patrocinador",
+    "sub": "Conheça as cotas e os espaços disponíveis.",
+    "kind": "sponsorplans"
+  },
+  {
+    "id": "interesse-patrocinio",
+    "role": "Público e atleta",
+    "title": "Solicitar proposta",
+    "sub": "Informe seus dados e a cota de interesse.",
+    "kind": "form",
+    "fields": [
+      [
+        "Empresa",
+        "text"
+      ],
+      [
+        "Responsável",
+        "text"
+      ],
+      [
+        "E-mail",
+        "email"
+      ],
+      [
+        "Telefone",
+        "tel"
+      ],
+      [
+        "Cota",
+        "select:Master|Ouro|Prata|Bronze|Apoiador"
+      ],
+      [
+        "Mensagem",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Enviar interesse",
+        "patrocinar"
+      ]
+    ]
+  },
+  {
+    "id": "regulamentos",
+    "role": "Público e atleta",
+    "title": "Regulamentos e documentos",
+    "sub": "Consulte as versões oficiais da edição.",
+    "kind": "docs"
+  },
+  {
+    "id": "ajuda",
+    "role": "Público e atleta",
+    "title": "Central de ajuda",
+    "sub": "Atendimento, segurança e contatos da organização.",
+    "kind": "help"
+  },
+  {
+    "id": "ocorrencia-publica",
+    "role": "Público e atleta",
+    "title": "Solicitar ajuda",
+    "sub": "Em emergência, procure o atendimento local imediatamente.",
+    "kind": "form",
+    "fields": [
+      [
+        "Categoria",
+        "select:Segurança|Atendimento médico|Suporte geral"
+      ],
+      [
+        "Local",
+        "text"
+      ],
+      [
+        "Descrição",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Registrar solicitação demonstrativa",
+        "ajuda"
+      ]
+    ]
+  },
+  {
+    "id": "fac-dashboard",
+    "role": "Faculdade",
+    "title": "Painel da delegação",
+    "sub": "Universidad del Pacífico · gestão da edição selecionada.",
+    "kind": "dashboard",
+    "kpis": [
+      [
+        "Atletas",
+        "84"
+      ],
+      [
+        "Equipes",
+        "12"
+      ],
+      [
+        "Pendências",
+        "5"
+      ],
+      [
+        "Alojamento",
+        "Solicitado"
+      ]
+    ],
+    "quick": [
+      [
+        "Inscrever faculdade",
+        "fac-inscricao"
+      ],
+      [
+        "Convidar atleta",
+        "fac-convite"
+      ],
+      [
+        "Abrir recurso",
+        "fac-recurso"
+      ],
+      [
+        "Enviar escalação",
+        "fac-escalacao"
+      ],
+      [
+        "Criar bolão",
+        "fac-bolao"
+      ]
+    ]
+  },
+  {
+    "id": "fac-inscricao",
+    "role": "Faculdade",
+    "title": "Inscrição da faculdade",
+    "sub": "Envie a solicitação de inscrição e indique a necessidade de alojamento.",
+    "kind": "facultyregister",
+    "fields": [
+      [
+        "Nome da faculdade",
+        "text"
+      ],
+      [
+        "Logo da faculdade",
+        "file"
+      ],
+      [
+        "Cidade / país",
+        "text"
+      ],
+      [
+        "Representante",
+        "text"
+      ],
+      [
+        "E-mail",
+        "email"
+      ],
+      [
+        "Telefone",
+        "tel"
+      ],
+      [
+        "Edição",
+        "select:PJC|CDE|Asunción"
+      ],
+      [
+        "Modalidades pretendidas",
+        "textarea"
+      ],
+      [
+        "Necessita alojamento?",
+        "select:Não|Sim"
+      ],
+      [
+        "Número estimado de hóspedes",
+        "number"
+      ]
+    ],
+    "actions": [
+      [
+        "Continuar para pagamento",
+        "fac-pagamento"
+      ]
+    ]
+  },
+  {
+    "id": "fac-pagamento",
+    "role": "Faculdade",
+    "title": "Pagamento da inscrição",
+    "sub": "Valor configurado pela organização · acesso após aprovação.",
+    "kind": "checkout",
+    "faculty": true
+  },
+  {
+    "id": "fac-equipes",
+    "role": "Faculdade",
+    "title": "Minhas equipes",
+    "sub": "Inscreva e acompanhe cada modalidade.",
+    "kind": "table",
+    "cols": [
+      "Modalidade",
+      "Categoria",
+      "Atletas",
+      "Situação"
+    ],
+    "rows": [
+      [
+        "Futsal",
+        "Masculino",
+        "12",
+        "Aprovada"
+      ],
+      [
+        "Vôlei",
+        "Feminino",
+        "10",
+        "Pendente"
+      ],
+      [
+        "Basquete",
+        "Masculino",
+        "9",
+        "Aprovada"
+      ]
+    ],
+    "actions": [
+      [
+        "Nova equipe",
+        "fac-equipe-form"
+      ],
+      [
+        "Escalação",
+        "fac-escalacao"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "fac-equipe-form",
+    "role": "Faculdade",
+    "title": "Inscrever equipe",
+    "sub": "Selecione modalidade, categoria e comissão técnica.",
+    "kind": "form",
+    "fields": [
+      [
+        "Modalidade",
+        "select:Futebol society|Futsal|Vôlei|Basquete|Handebol|Natação|Beach tennis|Atletismo|Jogos etílicos|Xadrez|Cheers|Bateria|Torcida"
+      ],
+      [
+        "Categoria",
+        "select:Masculino|Feminino|Misto"
+      ],
+      [
+        "Técnico",
+        "text"
+      ],
+      [
+        "Capitão",
+        "text"
+      ],
+      [
+        "Uniforme titular",
+        "file"
+      ],
+      [
+        "Uniforme reserva",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar equipe",
+        "fac-equipes"
+      ]
+    ]
+  },
+  {
+    "id": "fac-atletas",
+    "role": "Faculdade",
+    "title": "Atletas da delegação",
+    "sub": "Convites, vínculo, documentos e elegibilidade.",
+    "kind": "table",
+    "cols": [
+      "Atleta",
+      "Modalidade",
+      "Camisa",
+      "Validação"
+    ],
+    "rows": [
+      [
+        "João Henrique",
+        "Futsal",
+        "10",
+        "Aprovado"
+      ],
+      [
+        "Mariana Costa",
+        "Vôlei",
+        "7",
+        "Em análise"
+      ],
+      [
+        "Lucas Martins",
+        "Basquete",
+        "12",
+        "Pendente"
+      ]
+    ],
+    "actions": [
+      [
+        "Convidar atleta",
+        "fac-convite"
+      ],
+      [
+        "Documentação",
+        "fac-validacao"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "fac-convite",
+    "role": "Faculdade",
+    "title": "Convidar atleta",
+    "sub": "O estudante cria sua própria conta e completa seus documentos.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "E-mail ou telefone",
+        "text"
+      ],
+      [
+        "Equipe",
+        "select:Futsal masculino|Vôlei feminino|Basquete masculino"
+      ],
+      [
+        "Número de camisa",
+        "number"
+      ]
+    ],
+    "actions": [
+      [
+        "Enviar convite",
+        "fac-atletas"
+      ]
+    ]
+  },
+  {
+    "id": "fac-validacao",
+    "role": "Faculdade",
+    "title": "Validação de atletas",
+    "sub": "Confirme o vínculo antes da análise final da organização.",
+    "kind": "table",
+    "cols": [
+      "Atleta",
+      "Matrícula",
+      "Foto",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "João Henrique",
+        "Recebida",
+        "Recebida",
+        "Aprovado"
+      ],
+      [
+        "Mariana Costa",
+        "Recebida",
+        "Recebida",
+        "Em análise"
+      ],
+      [
+        "Lucas Martins",
+        "Pendente",
+        "Recebida",
+        "Pendente"
+      ]
+    ],
+    "actions": [
+      [
+        "Voltar aos atletas",
+        "fac-atletas"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "fac-escalacao",
+    "role": "Faculdade",
+    "title": "Escalação pré-jogo",
+    "sub": "Selecione somente atletas elegíveis e envie à arbitragem.",
+    "kind": "form",
+    "fields": [
+      [
+        "Partida",
+        "select:UP × UCP — Futsal|UP × UPE — Vôlei"
+      ],
+      [
+        "Titulares",
+        "textarea"
+      ],
+      [
+        "Reservas",
+        "textarea"
+      ],
+      [
+        "Capitão",
+        "text"
+      ],
+      [
+        "Técnico",
+        "text"
+      ]
+    ],
+    "actions": [
+      [
+        "Enviar escalação",
+        "fac-equipes"
+      ]
+    ]
+  },
+  {
+    "id": "fac-recursos",
+    "role": "Faculdade",
+    "title": "Recursos esportivos",
+    "sub": "Acompanhe protocolos e decisões disciplinares.",
+    "kind": "table",
+    "cols": [
+      "Protocolo",
+      "Motivo",
+      "Prazo",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "REC-0027",
+        "Atleta irregular",
+        "Até 18h",
+        "Em votação"
+      ],
+      [
+        "REC-0019",
+        "Erro de súmula",
+        "Encerrado",
+        "Homologado"
+      ]
+    ],
+    "actions": [
+      [
+        "Abrir recurso",
+        "fac-recurso"
+      ],
+      [
+        "Votar",
+        "fac-votar-recurso"
+      ],
+      [
+        "Apresentar defesa",
+        "fac-defesa"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "fac-recurso",
+    "role": "Faculdade",
+    "title": "Abrir recurso",
+    "sub": "Protocole a ocorrência com fundamento e provas.",
+    "kind": "form",
+    "fields": [
+      [
+        "Modalidade",
+        "select:Futebol society|Futsal|Vôlei|Basquete|Handebol|Natação|Beach tennis|Atletismo|Jogos etílicos|Xadrez|Cheers|Bateria|Torcida"
+      ],
+      [
+        "Partida",
+        "select:UP × UCP|UP × UPE"
+      ],
+      [
+        "Faculdade questionada",
+        "select:UCP|UPE|Outra"
+      ],
+      [
+        "Nome do atleta",
+        "text"
+      ],
+      [
+        "Número da camisa",
+        "number"
+      ],
+      [
+        "Descrição e regra violada",
+        "textarea"
+      ],
+      [
+        "Fotos, vídeos e documentos",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Protocolar recurso",
+        "fac-recursos"
+      ]
+    ]
+  },
+  {
+    "id": "fac-defesa",
+    "role": "Faculdade",
+    "title": "Apresentar defesa",
+    "sub": "Anexe a manifestação da faculdade questionada.",
+    "kind": "form",
+    "fields": [
+      [
+        "Protocolo",
+        "text"
+      ],
+      [
+        "Manifestação",
+        "textarea"
+      ],
+      [
+        "Provas e documentos",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Enviar defesa",
+        "fac-recursos"
+      ]
+    ]
+  },
+  {
+    "id": "fac-votar-recurso",
+    "role": "Faculdade",
+    "title": "Votação sigilosa de recurso",
+    "sub": "Representante habilitado · votos individuais não são publicados.",
+    "kind": "resourcevote"
+  },
+  {
+    "id": "fac-votacao",
+    "role": "Faculdade",
+    "title": "Votação dos representantes",
+    "sub": "Escolha um candidato por categoria · conforme regulamento.",
+    "kind": "vote"
+  },
+  {
+    "id": "fac-alojamento",
+    "role": "Faculdade",
+    "title": "Alojamento da delegação",
+    "sub": "Acompanhe vagas e pessoas autorizadas.",
+    "kind": "table",
+    "cols": [
+      "Estudante",
+      "Local",
+      "Credencial",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "João Henrique",
+        "Alojamento A",
+        "Alojamento",
+        "Ativa"
+      ],
+      [
+        "Mariana Costa",
+        "Alojamento A",
+        "Alojamento",
+        "Ativa"
+      ],
+      [
+        "Lucas Martins",
+        "A definir",
+        "—",
+        "Pendente"
+      ]
+    ],
+    "actions": [
+      [
+        "Solicitar / atualizar",
+        "fac-inscricao"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "fac-comunicados",
+    "role": "Faculdade",
+    "title": "Comunicados da organização",
+    "sub": "Avisos oficiais e confirmações de leitura.",
+    "kind": "notifications"
+  },
+  {
+    "id": "arb-dashboard",
+    "role": "Arbitragem",
+    "title": "Painel de arbitragem",
+    "sub": "Mesários e arbitragem em um único perfil.",
+    "kind": "dashboard",
+    "kpis": [
+      [
+        "Partidas hoje",
+        "8"
+      ],
+      [
+        "Em andamento",
+        "1"
+      ],
+      [
+        "A confirmar",
+        "2"
+      ],
+      [
+        "Finalizadas",
+        "5"
+      ]
+    ],
+    "quick": [
+      [
+        "Minha escala",
+        "arb-escala"
+      ],
+      [
+        "Check-in",
+        "arb-checkin"
+      ],
+      [
+        "Abrir súmula",
+        "arb-sumula"
+      ]
+    ]
+  },
+  {
+    "id": "arb-escala",
+    "role": "Arbitragem",
+    "title": "Minha escala de partidas",
+    "sub": "Jogos atribuídos à sua conta.",
+    "kind": "table",
+    "cols": [
+      "Horário",
+      "Modalidade",
+      "Confronto",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "09:00",
+        "Futsal",
+        "UP × UCP",
+        "Ao vivo"
+      ],
+      [
+        "10:00",
+        "Vôlei",
+        "UPE × UP",
+        "Agendada"
+      ],
+      [
+        "11:00",
+        "Basquete",
+        "UCP × UPE",
+        "Agendada"
+      ]
+    ],
+    "actions": [
+      [
+        "Abrir partida",
+        "arb-sumula"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "arb-checkin",
+    "role": "Arbitragem",
+    "title": "Check-in de atletas",
+    "sub": "Confira foto, vínculo, documentos e suspensão.",
+    "kind": "scan",
+    "scanType": "Atleta",
+    "target": "arb-sumula"
+  },
+  {
+    "id": "arb-sumula",
+    "role": "Arbitragem",
+    "title": "Súmula e placar ao vivo",
+    "sub": "Controle do cronômetro e registro de acontecimentos.",
+    "kind": "referee"
+  },
+  {
+    "id": "arb-evento",
+    "role": "Arbitragem",
+    "title": "Registrar acontecimento",
+    "sub": "A ação alimentará placar, súmula e estatísticas.",
+    "kind": "form",
+    "fields": [
+      [
+        "Tipo",
+        "select:Gol|Assistência|Cartão amarelo|Cartão vermelho|Substituição|Falta|Ponto|Set"
+      ],
+      [
+        "Equipe",
+        "select:UP|UCP"
+      ],
+      [
+        "Atleta",
+        "select:João Henrique — 10|Lucas Martins — 7|Gabriel Silva — 9"
+      ],
+      [
+        "Minuto / período",
+        "text"
+      ],
+      [
+        "Observação",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Registrar",
+        "arb-sumula"
+      ]
+    ]
+  },
+  {
+    "id": "arb-finalizar",
+    "role": "Arbitragem",
+    "title": "Finalizar partida",
+    "sub": "Revise a súmula antes de enviar para homologação.",
+    "kind": "form",
+    "fields": [
+      [
+        "Placar equipe A",
+        "number"
+      ],
+      [
+        "Placar equipe B",
+        "number"
+      ],
+      [
+        "Ocorrências",
+        "textarea"
+      ],
+      [
+        "Conferência",
+        "select:Súmula revisada|Requer correção"
+      ]
+    ],
+    "actions": [
+      [
+        "Enviar resultado",
+        "arb-escala"
+      ]
+    ]
+  },
+  {
+    "id": "op-dashboard",
+    "role": "Gerente operacional",
+    "title": "Gerência operacional",
+    "sub": "Supervisão por edição, sem misturar as telas de execução dos funcionários.",
+    "kind": "dashboard",
+    "kpis": [
+      [
+        "Entradas",
+        "1.248"
+      ],
+      [
+        "Pedidos abertos",
+        "32"
+      ],
+      [
+        "Retiradas",
+        "118"
+      ],
+      [
+        "Ocorrências",
+        "3"
+      ]
+    ],
+    "quick": [
+      [
+        "Supervisão da segurança",
+        "op-monitor-seg"
+      ],
+      [
+        "Supervisão do bar",
+        "op-monitor-bar"
+      ],
+      [
+        "Ocorrências",
+        "op-ocorrencias"
+      ]
+    ]
+  },
+  {
+    "id": "op-portaria",
+    "role": "Segurança",
+    "title": "Validar ingresso",
+    "sub": "Escaneie o QR Code e confirme os dados antes de liberar o acesso.",
+    "kind": "scan",
+    "scanType": "Ingresso",
+    "target": "seg-dashboard"
+  },
+  {
+    "id": "op-retirada",
+    "role": "Caixa do bar",
+    "title": "Validar retirada",
+    "sub": "Escaneie o QR Code e confirme os dados antes de liberar o acesso.",
+    "kind": "scan",
+    "scanType": "Pedido",
+    "target": "caixa-dashboard"
+  },
+  {
+    "id": "op-alojamento",
+    "role": "Segurança",
+    "title": "Validar acesso ao alojamento",
+    "sub": "Escaneie o QR Code e confirme os dados antes de liberar o acesso.",
+    "kind": "scan",
+    "scanType": "Alojamento",
+    "target": "seg-dashboard"
+  },
+  {
+    "id": "op-bar",
+    "role": "Bartender",
+    "title": "Fila de preparo do bar",
+    "sub": "Pedidos em tempo real por ponto de atendimento.",
+    "kind": "table",
+    "cols": [
+      "Pedido",
+      "Itens",
+      "Entrega",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "#1042",
+        "2 águas, 1 energético",
+        "Balcão A",
+        "Novo"
+      ],
+      [
+        "#1041",
+        "2 refrigerantes",
+        "Mesa 08",
+        "Preparando"
+      ],
+      [
+        "#1040",
+        "1 água",
+        "Balcão A",
+        "Pronto"
+      ]
+    ],
+    "actions": [
+      [
+        "Abrir pedido",
+        "op-pedido"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "op-pedido",
+    "role": "Bartender",
+    "title": "Detalhe do pedido #1042",
+    "sub": "Conferência e atualização do status de preparo.",
+    "kind": "order",
+    "staff": true
+  },
+  {
+    "id": "op-garcom",
+    "role": "Garçom",
+    "title": "Entregas do garçom",
+    "sub": "Pedidos por mesa ou área autorizada.",
+    "kind": "table",
+    "cols": [
+      "Pedido",
+      "Local",
+      "Itens",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "#1041",
+        "Mesa 08",
+        "2 bebidas",
+        "Pronto"
+      ],
+      [
+        "#1045",
+        "Camarote B",
+        "3 itens",
+        "Em rota"
+      ]
+    ],
+    "actions": [
+      [
+        "Abrir entrega",
+        "garcom-entrega"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "op-caixa",
+    "role": "Caixa do bar",
+    "title": "Caixa e vendas presenciais",
+    "sub": "Controle de transações e conferência de retiradas.",
+    "kind": "table",
+    "cols": [
+      "Venda",
+      "Origem",
+      "Valor",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "#1042",
+        "Online",
+        "R$ 28,00",
+        "Pago"
+      ],
+      [
+        "#1043",
+        "Caixa",
+        "R$ 18,00",
+        "Pago"
+      ]
+    ],
+    "actions": [
+      [
+        "Nova venda",
+        "caixa-venda"
+      ],
+      [
+        "Escanear retirada",
+        "op-retirada"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "op-ocorrencias",
+    "role": "Gerente operacional",
+    "title": "Ocorrências operacionais",
+    "sub": "Registros e encaminhamentos da equipe.",
+    "kind": "table",
+    "cols": [
+      "Protocolo",
+      "Tipo",
+      "Local",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "OC-001",
+        "Segurança",
+        "Entrada A",
+        "Aberto"
+      ],
+      [
+        "OC-002",
+        "Suporte",
+        "Quadra 2",
+        "Resolvido"
+      ]
+    ],
+    "actions": [
+      [
+        "Registrar ocorrência",
+        "op-ocorrencia-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "op-ocorrencia-form",
+    "role": "Gerente operacional",
+    "title": "Registrar ocorrência",
+    "sub": "Dados restritos à equipe autorizada.",
+    "kind": "form",
+    "fields": [
+      [
+        "Categoria",
+        "select:Segurança|Médica|Logística|Suporte"
+      ],
+      [
+        "Local",
+        "text"
+      ],
+      [
+        "Descrição",
+        "textarea"
+      ],
+      [
+        "Responsável",
+        "text"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "op-ocorrencias"
+      ]
+    ]
+  },
+  {
+    "id": "promoter",
+    "role": "Comercial",
+    "title": "Painel do promoter",
+    "sub": "Acompanhe vendas, comissão e metas.",
+    "kind": "dashboard",
+    "kpis": [
+      [
+        "Vendas",
+        "125"
+      ],
+      [
+        "Receita",
+        "R$ 10.000"
+      ],
+      [
+        "Comissão",
+        "R$ 1.000"
+      ],
+      [
+        "Meta",
+        "83%"
+      ]
+    ],
+    "quick": [
+      [
+        "Meu link / cupom",
+        "promoter-link"
+      ],
+      [
+        "Minhas vendas",
+        "promoter-vendas"
+      ],
+      [
+        "Comissões",
+        "promoter-comissoes"
+      ]
+    ]
+  },
+  {
+    "id": "promoter-link",
+    "role": "Comercial",
+    "title": "Meu link e cupom",
+    "sub": "Compartilhe sua divulgação e acompanhe atribuição.",
+    "kind": "promolink"
+  },
+  {
+    "id": "promoter-vendas",
+    "role": "Comercial",
+    "title": "Minhas vendas",
+    "sub": "Somente transações atribuídas ao seu código.",
+    "kind": "table",
+    "cols": [
+      "Venda",
+      "Festa",
+      "Valor",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "#908",
+        "Abertura",
+        "R$ 80",
+        "Pago"
+      ],
+      [
+        "#912",
+        "Encerramento",
+        "R$ 120",
+        "Pago"
+      ],
+      [
+        "#913",
+        "Abertura",
+        "R$ 80",
+        "Estornado"
+      ]
+    ],
+    "actions": [
+      [
+        "Comissões",
+        "promoter-comissoes"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "promoter-comissoes",
+    "role": "Comercial",
+    "title": "Minhas comissões",
+    "sub": "Valores líquidos após cancelamentos e regras da organização.",
+    "kind": "table",
+    "cols": [
+      "Período",
+      "Vendas",
+      "Comissão",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Edição PJC",
+        "125",
+        "R$ 1.000",
+        "A liberar"
+      ]
+    ],
+    "actions": [
+      [
+        "Ver vendas",
+        "promoter-vendas"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "sponsor-dashboard",
+    "role": "Comercial",
+    "title": "Painel do patrocinador",
+    "sub": "Acompanhe entregas e exposição da marca contratada.",
+    "kind": "dashboard",
+    "kpis": [
+      [
+        "Cota",
+        "Master"
+      ],
+      [
+        "Impressões",
+        "24.800"
+      ],
+      [
+        "Cliques",
+        "1.205"
+      ],
+      [
+        "Entregas",
+        "8/10"
+      ]
+    ],
+    "quick": [
+      [
+        "Entregas",
+        "sponsor-entregas"
+      ],
+      [
+        "Materiais",
+        "sponsor-materiais"
+      ]
+    ]
+  },
+  {
+    "id": "sponsor-entregas",
+    "role": "Comercial",
+    "title": "Entregas publicitárias",
+    "sub": "Relatório demonstrativo de exposição.",
+    "kind": "table",
+    "cols": [
+      "Espaço",
+      "Edição",
+      "Métrica",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Banner home",
+        "PJC",
+        "18.000 impressões",
+        "Publicado"
+      ],
+      [
+        "Telão",
+        "PJC",
+        "10 inserções",
+        "Concluído"
+      ],
+      [
+        "Placar ao vivo",
+        "PJC",
+        "6.800 impressões",
+        "Publicado"
+      ]
+    ],
+    "actions": [],
+    "kpis": []
+  },
+  {
+    "id": "sponsor-materiais",
+    "role": "Comercial",
+    "title": "Materiais da marca",
+    "sub": "Envie arquivos aprováveis pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Logo",
+        "file"
+      ],
+      [
+        "Banner",
+        "file"
+      ],
+      [
+        "Link de destino",
+        "text"
+      ],
+      [
+        "Observações",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Enviar material",
+        "sponsor-dashboard"
+      ]
+    ]
+  },
+  {
+    "id": "admin",
+    "role": "Administrador",
+    "title": "Painel de comando",
+    "sub": "Visão consolidada de todas as cidades e edições.",
+    "kind": "dashboard",
+    "kpis": [
+      [
+        "Faculdades",
+        "18"
+      ],
+      [
+        "Atletas",
+        "1.840"
+      ],
+      [
+        "Ingressos vendidos",
+        "4.250"
+      ],
+      [
+        "Receita bruta",
+        "R$ 480 mil"
+      ]
+    ],
+    "quick": [
+      [
+        "Central de operações",
+        "admin-operacoes"
+      ],
+      [
+        "Criar edição",
+        "admin-edicao-form"
+      ],
+      [
+        "Gerenciar jogos",
+        "admin-jogos"
+      ],
+      [
+        "Financeiro",
+        "admin-financeiro"
+      ],
+      [
+        "Funcionários",
+        "admin-staff"
+      ]
+    ]
+  },
+  {
+    "id": "admin-edicoes",
+    "role": "Administrador",
+    "title": "Edições e calendário",
+    "sub": "Gerencie cidades, anos, identidade visual e datas.",
+    "kind": "table",
+    "cols": [
+      "Edição",
+      "Ano",
+      "Inscrições",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "PJC",
+        "2027",
+        "A definir",
+        "Rascunho"
+      ],
+      [
+        "CDE",
+        "2027",
+        "A definir",
+        "Rascunho"
+      ],
+      [
+        "Asunción",
+        "2027",
+        "A definir",
+        "Rascunho"
+      ]
+    ],
+    "actions": [
+      [
+        "Nova edição",
+        "admin-edicao-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-faculdades",
+    "role": "Administrador",
+    "title": "Faculdades e inscrições",
+    "sub": "Aprovação e conciliação de pagamentos.",
+    "kind": "table",
+    "cols": [
+      "Faculdade",
+      "Valor",
+      "Pagamento",
+      "Situação"
+    ],
+    "rows": [
+      [
+        "UP",
+        "Configurável",
+        "Confirmado",
+        "Aprovada"
+      ],
+      [
+        "UCP",
+        "Configurável",
+        "Pendente",
+        "Em análise"
+      ]
+    ],
+    "actions": [
+      [
+        "Analisar inscrição",
+        "admin-aprovar"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-atletas",
+    "role": "Administrador",
+    "title": "Atletas e elegibilidade",
+    "sub": "Revise documentos e autorize credenciais.",
+    "kind": "table",
+    "cols": [
+      "Atleta",
+      "Faculdade",
+      "Documentos",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "João Henrique",
+        "UP",
+        "Completos",
+        "Aprovado"
+      ],
+      [
+        "Mariana Costa",
+        "UP",
+        "Completos",
+        "Em análise"
+      ]
+    ],
+    "actions": [
+      [
+        "Analisar cadastro",
+        "admin-aprovar-atleta"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-modalidades",
+    "role": "Administrador",
+    "title": "Modalidades e regulamentos",
+    "sub": "Configure categorias, regras, pontos e estatísticas.",
+    "kind": "table",
+    "cols": [
+      "Modalidade",
+      "Categorias",
+      "Formato",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Futebol society",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Futsal",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Vôlei",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Basquete",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Handebol",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Natação",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Beach tennis",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Atletismo",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Jogos etílicos",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Xadrez",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Cheers",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Bateria",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ],
+      [
+        "Torcida",
+        "Configurável",
+        "Configurável",
+        "Ativa"
+      ]
+    ],
+    "actions": [
+      [
+        "Configurar modalidade",
+        "admin-modal-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-jogos",
+    "role": "Administrador",
+    "title": "Partidas e programação",
+    "sub": "Crie partidas, grupos, horários e escalas.",
+    "kind": "table",
+    "cols": [
+      "Partida",
+      "Modalidade",
+      "Quadra",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "UP × UCP",
+        "Futsal",
+        "01",
+        "Ao vivo"
+      ],
+      [
+        "UPE × UP",
+        "Vôlei",
+        "02",
+        "Agendada"
+      ]
+    ],
+    "actions": [
+      [
+        "Nova partida",
+        "admin-jogo-form"
+      ],
+      [
+        "Sortear grupos",
+        "admin-sorteio"
+      ],
+      [
+        "Homologar",
+        "admin-homologar"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-locais",
+    "role": "Administrador",
+    "title": "Locais e mapa",
+    "sub": "Cadastre endereços e coordenadas.",
+    "kind": "table",
+    "cols": [
+      "Local",
+      "Tipo",
+      "Capacidade",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Quadra 01",
+        "Esporte",
+        "300",
+        "Ativo"
+      ],
+      [
+        "Arena principal",
+        "Festa",
+        "2.000",
+        "Ativo"
+      ]
+    ],
+    "actions": [
+      [
+        "Novo local",
+        "admin-local-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-recursos",
+    "role": "Administrador",
+    "title": "Recursos e disciplina",
+    "sub": "Controle prazos, votação, defesa e decisões.",
+    "kind": "table",
+    "cols": [
+      "Protocolo",
+      "Motivo",
+      "Votação",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "REC-0027",
+        "Atleta irregular",
+        "Aberta",
+        "Em análise"
+      ],
+      [
+        "REC-0019",
+        "Erro de súmula",
+        "Encerrada",
+        "Homologado"
+      ]
+    ],
+    "actions": [
+      [
+        "Analisar recurso",
+        "admin-recurso-form"
+      ],
+      [
+        "Suspensões",
+        "admin-suspensoes"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-suspensoes",
+    "role": "Administrador",
+    "title": "Suspensões e punições",
+    "sub": "Histórico de impedimentos e penalidades.",
+    "kind": "table",
+    "cols": [
+      "Atleta",
+      "Motivo",
+      "Duração",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Atleta exemplo",
+        "Cartão vermelho",
+        "1 partida",
+        "Ativa"
+      ]
+    ],
+    "actions": [
+      [
+        "Registrar sanção",
+        "admin-recurso-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-votacoes",
+    "role": "Administrador",
+    "title": "Votações oficiais",
+    "sub": "Gerencie grupos de voto, critérios e apuração.",
+    "kind": "table",
+    "cols": [
+      "Categoria",
+      "Popular",
+      "Faculdades"
+    ],
+    "rows": [
+      [
+        "Torcida",
+        "Aberta",
+        "Aberta"
+      ],
+      [
+        "Bateria",
+        "Programada",
+        "Programada"
+      ],
+      [
+        "Cheers",
+        "Programada",
+        "Programada"
+      ]
+    ],
+    "actions": [
+      [
+        "Configurar votação",
+        "admin-voto-form"
+      ],
+      [
+        "Apuração",
+        "admin-apuracao"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-festas",
+    "role": "Administrador",
+    "title": "Festas e bilheteria",
+    "sub": "Gerencie eventos, lotes, acessos e descontos.",
+    "kind": "table",
+    "cols": [
+      "Festa",
+      "Lote",
+      "Vendidos",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Abertura",
+        "1º",
+        "450",
+        "Ativa"
+      ],
+      [
+        "Encerramento",
+        "1º",
+        "320",
+        "Ativa"
+      ]
+    ],
+    "actions": [
+      [
+        "Nova festa",
+        "admin-festa-form"
+      ],
+      [
+        "Ingressos",
+        "admin-ingressos"
+      ],
+      [
+        "Setores e mapa",
+        "admin-setores"
+      ],
+      [
+        "Gerenciar lotes",
+        "admin-lotes"
+      ],
+      [
+        "Pacotes e passaportes",
+        "admin-pacotes"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-ingressos",
+    "role": "Administrador",
+    "title": "Ingressos e cortesias",
+    "sub": "Controle emissões, estornos e capacidade.",
+    "kind": "table",
+    "cols": [
+      "Código",
+      "Tipo",
+      "Festa",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "INT-1092",
+        "Atleta",
+        "Abertura",
+        "Ativo"
+      ],
+      [
+        "INT-1093",
+        "Público",
+        "Abertura",
+        "Utilizado"
+      ]
+    ],
+    "actions": [
+      [
+        "Emitir cortesia",
+        "admin-cortesia"
+      ],
+      [
+        "Gerenciar lotes",
+        "admin-lotes"
+      ],
+      [
+        "Pacotes",
+        "admin-pacotes"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-promoters",
+    "role": "Administrador",
+    "title": "Promoters e comissões",
+    "sub": "Links, metas, atribuição e pagamentos.",
+    "kind": "table",
+    "cols": [
+      "Promoter",
+      "Vendas",
+      "Comissão",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Ana",
+        "125",
+        "10%",
+        "Ativo"
+      ],
+      [
+        "Carlos",
+        "84",
+        "8%",
+        "Ativo"
+      ]
+    ],
+    "actions": [
+      [
+        "Novo promoter",
+        "admin-promoter-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-bar",
+    "role": "Administrador",
+    "title": "Gestão do bar",
+    "sub": "Bares, catálogo, operação e estoque.",
+    "kind": "table",
+    "cols": [
+      "Produto",
+      "Preço exemplo",
+      "Estoque",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Água",
+        "R$ 5",
+        "150",
+        "Ativo"
+      ],
+      [
+        "Refrigerante",
+        "R$ 8",
+        "85",
+        "Ativo"
+      ],
+      [
+        "Energético",
+        "R$ 18",
+        "40",
+        "Ativo"
+      ]
+    ],
+    "actions": [
+      [
+        "Novo produto",
+        "admin-produto"
+      ],
+      [
+        "Estoque",
+        "admin-estoque"
+      ],
+      [
+        "Pedidos",
+        "op-bar"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-estoque",
+    "role": "Administrador",
+    "title": "Estoque e movimentações",
+    "sub": "Controle por produto e ponto de venda.",
+    "kind": "table",
+    "cols": [
+      "Produto",
+      "Local",
+      "Saldo",
+      "Alerta"
+    ],
+    "rows": [
+      [
+        "Água",
+        "Bar A",
+        "150",
+        "Normal"
+      ],
+      [
+        "Energético",
+        "Bar B",
+        "12",
+        "Baixo"
+      ]
+    ],
+    "actions": [
+      [
+        "Movimentar estoque",
+        "admin-movimento"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-loja",
+    "role": "Administrador",
+    "title": "Loja oficial",
+    "sub": "Catálogo, pedidos, preços e disponibilidade.",
+    "kind": "table",
+    "cols": [
+      "Produto",
+      "Preço exemplo",
+      "Saldo",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Camiseta oficial",
+        "R$ 69",
+        "80",
+        "Ativo"
+      ],
+      [
+        "Boné",
+        "R$ 49",
+        "45",
+        "Ativo"
+      ]
+    ],
+    "actions": [
+      [
+        "Novo produto",
+        "admin-produto"
+      ],
+      [
+        "Pedidos da loja",
+        "admin-loja-pedidos"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-patrocinios",
+    "role": "Administrador",
+    "title": "Patrocínios e cotas",
+    "sub": "Configure preços, inventário e exposição.",
+    "kind": "table",
+    "cols": [
+      "Cota",
+      "Preço",
+      "Vagas",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Master",
+        "A definir",
+        "1",
+        "Disponível"
+      ],
+      [
+        "Ouro",
+        "A definir",
+        "3",
+        "Disponível"
+      ],
+      [
+        "Prata",
+        "A definir",
+        "5",
+        "Disponível"
+      ]
+    ],
+    "actions": [
+      [
+        "Nova cota",
+        "admin-cota"
+      ],
+      [
+        "Solicitações",
+        "admin-leads"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-leads",
+    "role": "Administrador",
+    "title": "Propostas de patrocínio",
+    "sub": "Acompanhe contatos e negociações.",
+    "kind": "table",
+    "cols": [
+      "Empresa",
+      "Cota",
+      "Contato",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Empresa exemplo",
+        "Master",
+        "Comercial",
+        "Em negociação"
+      ]
+    ],
+    "actions": [
+      [
+        "Configurar cota",
+        "admin-cota"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-alojamentos",
+    "role": "Administrador",
+    "title": "Gestão de alojamentos",
+    "sub": "Capacidade, credenciais, delegações e check-in.",
+    "kind": "table",
+    "cols": [
+      "Local",
+      "Vagas",
+      "Ocupação",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Alojamento A",
+        "120",
+        "94",
+        "Ativo"
+      ],
+      [
+        "Alojamento B",
+        "80",
+        "45",
+        "Ativo"
+      ]
+    ],
+    "actions": [
+      [
+        "Novo alojamento",
+        "admin-aloj-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-staff",
+    "role": "Administrador",
+    "title": "Funcionários e permissões",
+    "sub": "Crie usuários por função e edição.",
+    "kind": "table",
+    "cols": [
+      "Nome",
+      "Função",
+      "Edição",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Carlos",
+        "Arbitragem",
+        "PJC",
+        "Ativo"
+      ],
+      [
+        "Ana",
+        "Segurança",
+        "PJC",
+        "Ativo"
+      ],
+      [
+        "Marcos",
+        "Bartender",
+        "PJC",
+        "Ativo"
+      ]
+    ],
+    "actions": [
+      [
+        "Novo funcionário",
+        "admin-staff-form"
+      ],
+      [
+        "Permissões",
+        "admin-permissoes"
+      ],
+      [
+        "Escalas",
+        "admin-escalas"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-escalas",
+    "role": "Administrador",
+    "title": "Escala de funcionários",
+    "sub": "Turnos, locais, presença e responsáveis.",
+    "kind": "table",
+    "cols": [
+      "Funcionário",
+      "Turno",
+      "Local",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Carlos",
+        "08–12h",
+        "Quadra 1",
+        "Confirmado"
+      ],
+      [
+        "Ana",
+        "20–00h",
+        "Portaria",
+        "Confirmado"
+      ]
+    ],
+    "actions": [
+      [
+        "Cadastrar funcionário",
+        "admin-staff-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-fornecedores",
+    "role": "Administrador",
+    "title": "Fornecedores e contratos",
+    "sub": "Controle serviços, vencimentos e responsáveis.",
+    "kind": "table",
+    "cols": [
+      "Fornecedor",
+      "Serviço",
+      "Valor",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Fornecedor A",
+        "Sonorização",
+        "A definir",
+        "Contratado"
+      ],
+      [
+        "Fornecedor B",
+        "Estrutura",
+        "A definir",
+        "Em cotação"
+      ]
+    ],
+    "actions": [
+      [
+        "Novo fornecedor",
+        "admin-forn-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-despesas",
+    "role": "Administrador",
+    "title": "Despesas e contas a pagar",
+    "sub": "Centro de custo e comprovantes.",
+    "kind": "table",
+    "cols": [
+      "Descrição",
+      "Categoria",
+      "Valor",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Locação",
+        "Estrutura",
+        "R$ 12.000",
+        "Pendente"
+      ],
+      [
+        "Som",
+        "Festas",
+        "R$ 8.000",
+        "Pago"
+      ]
+    ],
+    "actions": [
+      [
+        "Nova despesa",
+        "admin-desp-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-conciliacao",
+    "role": "Administrador",
+    "title": "Conciliação de pagamentos",
+    "sub": "Compare pedidos com transações confirmadas.",
+    "kind": "table",
+    "cols": [
+      "Transação",
+      "Origem",
+      "Valor",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "PAY-01",
+        "Ingresso",
+        "R$ 80",
+        "Conciliado"
+      ],
+      [
+        "PAY-02",
+        "Bar",
+        "R$ 28",
+        "Pendente"
+      ]
+    ],
+    "actions": [],
+    "kpis": []
+  },
+  {
+    "id": "admin-achados",
+    "role": "Administrador",
+    "title": "Achados e perdidos",
+    "sub": "Somente a organização publica e registra retirada.",
+    "kind": "table",
+    "cols": [
+      "Item",
+      "Local encontrado",
+      "Estado",
+      "Registro"
+    ],
+    "rows": [
+      [
+        "Chaveiro azul",
+        "Quadra 1",
+        "Disponível",
+        "AP-01"
+      ],
+      [
+        "Documento — iniciais J.S.",
+        "Arena",
+        "Retirado",
+        "AP-02"
+      ]
+    ],
+    "actions": [
+      [
+        "Publicar item",
+        "admin-achado-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-conteudo",
+    "role": "Administrador",
+    "title": "Marketing e conteúdo",
+    "sub": "Notícias, banners, notificações e artes automáticas.",
+    "kind": "table",
+    "cols": [
+      "Conteúdo",
+      "Canal",
+      "Estado",
+      "Edição"
+    ],
+    "rows": [
+      [
+        "Abertura de inscrições",
+        "Site",
+        "Rascunho",
+        "PJC"
+      ],
+      [
+        "Resultado final",
+        "Instagram",
+        "Gerado",
+        "CDE"
+      ]
+    ],
+    "actions": [
+      [
+        "Novo comunicado",
+        "admin-noticia"
+      ],
+      [
+        "Artes automáticas",
+        "admin-artes"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-historico",
+    "role": "Administrador",
+    "title": "Histórico e hall da fama",
+    "sub": "Importe resultados históricos verificados.",
+    "kind": "table",
+    "cols": [
+      "Ano",
+      "Cidade",
+      "Registro",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Ano a confirmar",
+        "PJC",
+        "Campeão geral",
+        "A cadastrar"
+      ],
+      [
+        "Ano a confirmar",
+        "CDE",
+        "Medalhas",
+        "A cadastrar"
+      ]
+    ],
+    "actions": [
+      [
+        "Cadastrar resultado",
+        "admin-hist-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-premiacao",
+    "role": "Administrador",
+    "title": "Central de premiações",
+    "sub": "Confira vencedores e ordem de entrega.",
+    "kind": "table",
+    "cols": [
+      "Premiação",
+      "Categoria",
+      "Vencedor",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Campeão geral",
+        "Faculdade",
+        "A definir",
+        "Pendente"
+      ],
+      [
+        "Melhor atleta",
+        "Feminino",
+        "A definir",
+        "Pendente"
+      ]
+    ],
+    "actions": [
+      [
+        "Configurar critérios",
+        "admin-modal-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-documentos",
+    "role": "Administrador",
+    "title": "Regulamentos e termos",
+    "sub": "Controle de versões e aceites.",
+    "kind": "table",
+    "cols": [
+      "Documento",
+      "Versão",
+      "Edição",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Regulamento geral",
+        "1.0",
+        "PJC",
+        "Rascunho"
+      ],
+      [
+        "Termos de participação",
+        "1.0",
+        "PJC",
+        "Rascunho"
+      ]
+    ],
+    "actions": [
+      [
+        "Novo documento",
+        "admin-doc-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-ocorrencias",
+    "role": "Administrador",
+    "title": "Ocorrências e ouvidoria",
+    "sub": "Acesso restrito e encaminhamento.",
+    "kind": "table",
+    "cols": [
+      "Protocolo",
+      "Tipo",
+      "Responsável",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "OC-001",
+        "Segurança",
+        "Equipe A",
+        "Aberto"
+      ],
+      [
+        "OC-002",
+        "Suporte",
+        "Equipe B",
+        "Resolvido"
+      ]
+    ],
+    "actions": [
+      [
+        "Registrar",
+        "op-ocorrencia-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-auditoria",
+    "role": "Administrador",
+    "title": "Auditoria e segurança",
+    "sub": "Histórico de ações e sincronização.",
+    "kind": "table",
+    "cols": [
+      "Horário",
+      "Usuário",
+      "Ação",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "10:32",
+        "Mesário 01",
+        "Registrou gol",
+        "Sincronizado"
+      ],
+      [
+        "10:35",
+        "Portaria 01",
+        "Validou ingresso",
+        "Sincronizado"
+      ]
+    ],
+    "actions": [],
+    "kpis": []
+  },
+  {
+    "id": "admin-transporte",
+    "role": "Administrador",
+    "title": "Transporte e logística",
+    "sub": "Rotas, pontos de embarque e horários.",
+    "kind": "table",
+    "cols": [
+      "Rota",
+      "Origem",
+      "Destino",
+      "Horário"
+    ],
+    "rows": [
+      [
+        "Linha A",
+        "Alojamento A",
+        "Quadra 1",
+        "08:00"
+      ]
+    ],
+    "actions": [
+      [
+        "Cadastrar local",
+        "admin-local-form"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-equipamentos",
+    "role": "Administrador",
+    "title": "Materiais e equipamentos",
+    "sub": "Controle entregas, devoluções e estoque.",
+    "kind": "table",
+    "cols": [
+      "Item",
+      "Quantidade",
+      "Responsável",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Bolas de futsal",
+        "12",
+        "Coordenação",
+        "Disponível"
+      ]
+    ],
+    "actions": [
+      [
+        "Movimentar",
+        "admin-movimento"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-relatorios",
+    "role": "Administrador",
+    "title": "Relatórios e exportações",
+    "sub": "Indicadores esportivos e comerciais por edição.",
+    "kind": "table",
+    "cols": [
+      "Relatório",
+      "Período",
+      "Formato",
+      "Estado"
+    ],
+    "rows": [
+      [
+        "Resumo financeiro",
+        "Edição",
+        "CSV / PDF",
+        "Disponível"
+      ],
+      [
+        "Resultados esportivos",
+        "Edição",
+        "CSV / PDF",
+        "Disponível"
+      ]
+    ],
+    "actions": [
+      [
+        "Financeiro",
+        "admin-financeiro"
+      ]
+    ],
+    "kpis": []
+  },
+  {
+    "id": "admin-edicao-form",
+    "role": "Administrador",
+    "title": "Criar / editar edição",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "Cidade",
+        "select:PJC|CDE|Asunción|Outra"
+      ],
+      [
+        "Ano",
+        "number"
+      ],
+      [
+        "Início",
+        "date"
+      ],
+      [
+        "Fim",
+        "date"
+      ],
+      [
+        "Logo",
+        "file"
+      ],
+      [
+        "Cor principal",
+        "color"
+      ],
+      [
+        "Cor secundária",
+        "color"
+      ],
+      [
+        "Valor de inscrição",
+        "number"
+      ],
+      [
+        "Moeda",
+        "select:BRL|PYG"
+      ],
+      [
+        "Regulamento",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-edicoes"
+      ]
+    ]
+  },
+  {
+    "id": "admin-aprovar",
+    "role": "Administrador",
+    "title": "Analisar inscrição da faculdade",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Faculdade",
+        "text"
+      ],
+      [
+        "Pagamento",
+        "select:Confirmado|Pendente"
+      ],
+      [
+        "Situação",
+        "select:Aprovar|Solicitar correção|Rejeitar"
+      ],
+      [
+        "Observações",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-faculdades"
+      ]
+    ]
+  },
+  {
+    "id": "admin-aprovar-atleta",
+    "role": "Administrador",
+    "title": "Analisar documentos do atleta",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Atleta",
+        "text"
+      ],
+      [
+        "Documentos",
+        "file"
+      ],
+      [
+        "Vínculo",
+        "select:Confirmado|Pendente"
+      ],
+      [
+        "Elegibilidade",
+        "select:Aprovar|Solicitar correção|Rejeitar"
+      ],
+      [
+        "Motivo",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-atletas"
+      ]
+    ]
+  },
+  {
+    "id": "admin-modal-form",
+    "role": "Administrador",
+    "title": "Regras e pontuação",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Modalidade",
+        "select:Futebol society|Futsal|Vôlei|Basquete|Handebol|Natação|Beach tennis|Atletismo|Jogos etílicos|Xadrez|Cheers|Bateria|Torcida"
+      ],
+      [
+        "Categorias",
+        "text"
+      ],
+      [
+        "Formato",
+        "select:Grupos e mata-mata|Pontos corridos|Provas|Votação"
+      ],
+      [
+        "Tempo / períodos",
+        "text"
+      ],
+      [
+        "Pontos por colocação",
+        "textarea"
+      ],
+      [
+        "Critérios de desempate",
+        "textarea"
+      ],
+      [
+        "Critério ranking atleta",
+        "textarea"
+      ],
+      [
+        "Regulamento",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-modalidades"
+      ]
+    ]
+  },
+  {
+    "id": "admin-jogo-form",
+    "role": "Administrador",
+    "title": "Criar partida",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Modalidade",
+        "select:Futebol society|Futsal|Vôlei|Basquete|Handebol|Natação|Beach tennis|Atletismo|Jogos etílicos|Xadrez|Cheers|Bateria|Torcida"
+      ],
+      [
+        "Equipe A",
+        "select:UP|UCP|UPE"
+      ],
+      [
+        "Equipe B",
+        "select:UCP|UPE|UP"
+      ],
+      [
+        "Data",
+        "date"
+      ],
+      [
+        "Hora",
+        "time"
+      ],
+      [
+        "Local",
+        "text"
+      ],
+      [
+        "Arbitragem",
+        "text"
+      ],
+      [
+        "Fase",
+        "text"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-jogos"
+      ]
+    ]
+  },
+  {
+    "id": "admin-sorteio",
+    "role": "Administrador",
+    "title": "Sortear grupos e gerar tabela",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Modalidade",
+        "select:Futsal|Vôlei|Basquete"
+      ],
+      [
+        "Equipes",
+        "textarea"
+      ],
+      [
+        "Grupos",
+        "number"
+      ],
+      [
+        "Formato",
+        "select:Grupos e mata-mata|Pontos corridos"
+      ],
+      [
+        "Intervalo mínimo",
+        "number"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-jogos"
+      ]
+    ]
+  },
+  {
+    "id": "admin-homologar",
+    "role": "Administrador",
+    "title": "Homologar resultado",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Partida",
+        "text"
+      ],
+      [
+        "Placar final",
+        "text"
+      ],
+      [
+        "Observações",
+        "textarea"
+      ],
+      [
+        "Decisão",
+        "select:Homologar|Solicitar correção"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-jogos"
+      ]
+    ]
+  },
+  {
+    "id": "admin-local-form",
+    "role": "Administrador",
+    "title": "Cadastrar local",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "Tipo",
+        "select:Quadra|Festa|Bar|Alojamento|Atendimento"
+      ],
+      [
+        "Endereço",
+        "text"
+      ],
+      [
+        "Latitude",
+        "number"
+      ],
+      [
+        "Longitude",
+        "number"
+      ],
+      [
+        "Capacidade",
+        "number"
+      ],
+      [
+        "Foto",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-locais"
+      ]
+    ]
+  },
+  {
+    "id": "admin-recurso-form",
+    "role": "Administrador",
+    "title": "Analisar recurso e decisão",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Protocolo",
+        "text"
+      ],
+      [
+        "Prazo de defesa",
+        "datetime-local"
+      ],
+      [
+        "Prazo de votação",
+        "datetime-local"
+      ],
+      [
+        "Eleitores habilitados",
+        "textarea"
+      ],
+      [
+        "Decisão",
+        "select:Em análise|Abrir votação|Homologar|Rejeitar"
+      ],
+      [
+        "Penalidade prevista",
+        "textarea"
+      ],
+      [
+        "Fundamentação",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-recursos"
+      ]
+    ]
+  },
+  {
+    "id": "admin-voto-form",
+    "role": "Administrador",
+    "title": "Configurar votação",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Categoria",
+        "select:Torcida|Bateria|Cheers"
+      ],
+      [
+        "Abertura",
+        "datetime-local"
+      ],
+      [
+        "Encerramento",
+        "datetime-local"
+      ],
+      [
+        "Peso popular",
+        "number"
+      ],
+      [
+        "Peso arbitragem",
+        "number"
+      ],
+      [
+        "Peso faculdades",
+        "number"
+      ],
+      [
+        "Desempate",
+        "select:A definir|Arbitragem|Segundo turno"
+      ],
+      [
+        "Candidatos",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-votacoes"
+      ]
+    ]
+  },
+  {
+    "id": "admin-festa-form",
+    "role": "Administrador",
+    "title": "Cadastrar festa",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "Data",
+        "datetime-local"
+      ],
+      [
+        "Local",
+        "text"
+      ],
+      [
+        "Capacidade",
+        "number"
+      ],
+      [
+        "Cortesia atleta",
+        "select:Não|Sim"
+      ],
+      [
+        "Imagem",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Configurar setores e mapa",
+        "admin-setores"
+      ],
+      [
+        "Configurar todos os lotes",
+        "admin-lotes"
+      ],
+      [
+        "Salvar",
+        "admin-festas"
+      ]
+    ]
+  },
+  {
+    "id": "admin-cortesia",
+    "role": "Administrador",
+    "title": "Emitir cortesia",
+    "sub": "Emita uma cortesia individual para uma festa e setor.",
+    "kind": "form",
+    "fields": [
+      [
+        "Participante",
+        "text"
+      ],
+      [
+        "Festa",
+        "text"
+      ],
+      [
+        "Motivo",
+        "text"
+      ],
+      [
+        "Quantidade",
+        "number"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-ingressos"
+      ]
+    ]
+  },
+  {
+    "id": "admin-promoter-form",
+    "role": "Administrador",
+    "title": "Cadastrar promoter",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "E-mail",
+        "email"
+      ],
+      [
+        "Comissão (%)",
+        "number"
+      ],
+      [
+        "Meta",
+        "number"
+      ],
+      [
+        "Cupom",
+        "text"
+      ],
+      [
+        "Edição",
+        "select:PJC|CDE|Asunción"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-promoters"
+      ]
+    ]
+  },
+  {
+    "id": "admin-produto",
+    "role": "Administrador",
+    "title": "Cadastrar produto",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "Canal",
+        "select:Bar|Loja"
+      ],
+      [
+        "Categoria",
+        "text"
+      ],
+      [
+        "Preço",
+        "number"
+      ],
+      [
+        "Estoque",
+        "number"
+      ],
+      [
+        "Foto",
+        "file"
+      ],
+      [
+        "Restrição etária",
+        "select:Não|Sim"
+      ],
+      [
+        "Tamanhos / variações",
+        "text"
+      ],
+      [
+        "Descrição",
+        "textarea"
+      ],
+      [
+        "Custo unitário",
+        "number"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar loja",
+        "admin-loja"
+      ],
+      [
+        "Salvar bar",
+        "admin-bar"
+      ]
+    ]
+  },
+  {
+    "id": "admin-movimento",
+    "role": "Administrador",
+    "title": "Movimentar estoque",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Produto",
+        "text"
+      ],
+      [
+        "Local",
+        "text"
+      ],
+      [
+        "Tipo",
+        "select:Entrada|Saída|Ajuste|Perda"
+      ],
+      [
+        "Quantidade",
+        "number"
+      ],
+      [
+        "Motivo",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-estoque"
+      ]
+    ]
+  },
+  {
+    "id": "admin-cota",
+    "role": "Administrador",
+    "title": "Configurar cota de patrocínio",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome da cota",
+        "text"
+      ],
+      [
+        "Preço",
+        "number"
+      ],
+      [
+        "Vagas",
+        "number"
+      ],
+      [
+        "Espaços e entregas",
+        "textarea"
+      ],
+      [
+        "Exclusividade",
+        "text"
+      ],
+      [
+        "Contrato",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-patrocinios"
+      ]
+    ]
+  },
+  {
+    "id": "admin-aloj-form",
+    "role": "Administrador",
+    "title": "Cadastrar alojamento",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "Endereço",
+        "text"
+      ],
+      [
+        "Capacidade",
+        "number"
+      ],
+      [
+        "Responsável",
+        "text"
+      ],
+      [
+        "Regras",
+        "textarea"
+      ],
+      [
+        "Delegações",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-alojamentos"
+      ]
+    ]
+  },
+  {
+    "id": "admin-staff-form",
+    "role": "Administrador",
+    "title": "Cadastrar funcionário",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "E-mail",
+        "email"
+      ],
+      [
+        "Função",
+        "select:Arbitragem|Segurança|Caixa do bar|Bartender|Garçom|Gerente operacional|Loja|Financeiro|Marketing|Promoter"
+      ],
+      [
+        "Edição",
+        "select:PJC|CDE|Asunción"
+      ],
+      [
+        "Local autorizado",
+        "text"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-staff"
+      ]
+    ]
+  },
+  {
+    "id": "admin-forn-form",
+    "role": "Administrador",
+    "title": "Cadastrar fornecedor",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Empresa",
+        "text"
+      ],
+      [
+        "Contato",
+        "text"
+      ],
+      [
+        "Serviço",
+        "text"
+      ],
+      [
+        "Valor",
+        "number"
+      ],
+      [
+        "Vencimento",
+        "date"
+      ],
+      [
+        "Contrato",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-fornecedores"
+      ]
+    ]
+  },
+  {
+    "id": "admin-desp-form",
+    "role": "Administrador",
+    "title": "Registrar despesa",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Descrição",
+        "text"
+      ],
+      [
+        "Centro de custo",
+        "text"
+      ],
+      [
+        "Valor",
+        "number"
+      ],
+      [
+        "Vencimento",
+        "date"
+      ],
+      [
+        "Comprovante",
+        "file"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-despesas"
+      ]
+    ]
+  },
+  {
+    "id": "admin-achado-form",
+    "role": "Administrador",
+    "title": "Publicar objeto encontrado",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Descrição pública sem dados sensíveis",
+        "text"
+      ],
+      [
+        "Local encontrado",
+        "text"
+      ],
+      [
+        "Foto sem dados sensíveis",
+        "file"
+      ],
+      [
+        "Ponto de retirada",
+        "text"
+      ],
+      [
+        "Observação interna",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-achados"
+      ]
+    ]
+  },
+  {
+    "id": "admin-noticia",
+    "role": "Administrador",
+    "title": "Criar comunicado",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Título",
+        "text"
+      ],
+      [
+        "Público",
+        "select:Todos|Faculdades|Atletas|Funcionários"
+      ],
+      [
+        "Conteúdo",
+        "textarea"
+      ],
+      [
+        "Imagem",
+        "file"
+      ],
+      [
+        "Publicação",
+        "datetime-local"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-conteudo"
+      ]
+    ]
+  },
+  {
+    "id": "admin-hist-form",
+    "role": "Administrador",
+    "title": "Cadastrar resultado histórico",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Ano",
+        "number"
+      ],
+      [
+        "Cidade",
+        "text"
+      ],
+      [
+        "Modalidade",
+        "text"
+      ],
+      [
+        "Faculdade campeã",
+        "text"
+      ],
+      [
+        "Fonte / documento",
+        "file"
+      ],
+      [
+        "Observação",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-historico"
+      ]
+    ]
+  },
+  {
+    "id": "admin-doc-form",
+    "role": "Administrador",
+    "title": "Publicar documento",
+    "sub": "Configuração demonstrativa · campos e regras finais definidos pela organização.",
+    "kind": "form",
+    "fields": [
+      [
+        "Título",
+        "text"
+      ],
+      [
+        "Versão",
+        "text"
+      ],
+      [
+        "Edição",
+        "text"
+      ],
+      [
+        "Arquivo",
+        "file"
+      ],
+      [
+        "Exige aceite?",
+        "select:Sim|Não"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin-documentos"
+      ]
+    ]
+  },
+  {
+    "id": "admin-financeiro",
+    "role": "Administrador",
+    "title": "Financeiro consolidado",
+    "sub": "Receitas, despesas, margem e comparativo entre edições.",
+    "kind": "finance"
+  },
+  {
+    "id": "admin-permissoes",
+    "role": "Administrador",
+    "title": "Permissões por função",
+    "sub": "Acesso mínimo necessário, por edição e área.",
+    "kind": "permissions"
+  },
+  {
+    "id": "admin-apuracao",
+    "role": "Administrador",
+    "title": "Apuração das votações",
+    "sub": "Cada grupo vale um ponto; desempate configurável.",
+    "kind": "tally"
+  },
+  {
+    "id": "admin-artes",
+    "role": "Administrador",
+    "title": "Gerador de artes",
+    "sub": "Resultados, escalações, campeões e conquistas.",
+    "kind": "recap"
+  },
+  {
+    "id": "telao",
+    "role": "Administrador",
+    "title": "Modo telão",
+    "sub": "Exibição em tela cheia sincronizada com os jogos.",
+    "kind": "screen"
+  },
+  {
+    "id": "admin-config",
+    "role": "Administrador",
+    "title": "Configurações gerais",
+    "sub": "Idiomas, moedas, pagamentos e integrações.",
+    "kind": "form",
+    "fields": [
+      [
+        "Idioma padrão",
+        "select:Português|Español"
+      ],
+      [
+        "Moeda",
+        "select:BRL|PYG"
+      ],
+      [
+        "Provedor de pagamentos",
+        "text"
+      ],
+      [
+        "Notificações",
+        "select:Ativas|Inativas"
+      ],
+      [
+        "Fuso horário da edição",
+        "text"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin"
+      ]
+    ]
+  },
+  {
+    "id": "admin-bolao",
+    "role": "Administrador",
+    "title": "Bolão e fantasy",
+    "sub": "Regras, pontuação e premiação gratuita.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "Pontuação por acerto",
+        "number"
+      ],
+      [
+        "Prazo",
+        "datetime-local"
+      ],
+      [
+        "Regras",
+        "textarea"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin"
+      ]
+    ]
+  },
+  {
+    "id": "admin-beneficios",
+    "role": "Administrador",
+    "title": "Benefícios e parceiros",
+    "sub": "Cadastre condições e público elegível.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome",
+        "text"
+      ],
+      [
+        "Parceiro",
+        "text"
+      ],
+      [
+        "Desconto / benefício",
+        "text"
+      ],
+      [
+        "Elegibilidade",
+        "select:Atleta|Estudante|Todos"
+      ],
+      [
+        "Validade",
+        "date"
+      ]
+    ],
+    "actions": [
+      [
+        "Salvar",
+        "admin"
+      ]
+    ]
+  },
+  {
+    "id": "cadastro-atleta",
+    "role": "Público e atleta",
+    "title": "Cadastro de atleta",
+    "sub": "Vincule seu perfil à delegação e envie documentos.",
+    "kind": "athregister"
+  },
+  {
+    "id": "recuperar-senha",
+    "role": "Público e atleta",
+    "title": "Recuperar senha",
+    "sub": "Recupere o acesso à sua conta.",
+    "kind": "reset"
+  },
+  {
+    "id": "festa-mapa",
+    "role": "Público e atleta",
+    "title": "Mapa e setores",
+    "sub": "Escolha onde você quer curtir a festa.",
+    "kind": "partymap"
+  },
+  {
+    "id": "admin-setores",
+    "role": "Administrador",
+    "title": "Mapa e setores da festa",
+    "sub": "Configure o mapa, preços e capacidade de cada área.",
+    "kind": "sectoradmin"
+  },
+  {
+    "id": "admin-setor-form",
+    "role": "Administrador",
+    "title": "Editar setor",
+    "sub": "Defina regras, estoque e acesso por setor.",
+    "kind": "form",
+    "fields": [
+      [
+        "Nome / código",
+        "text"
+      ],
+      [
+        "Tipo",
+        "select:Pista|Camarote|Bangalô"
+      ],
+      [
+        "Venda",
+        "select:Individual|Reserva do espaço"
+      ],
+      [
+        "Capacidade",
+        "number"
+      ],
+      [
+        "Cortesia atleta",
+        "select:Não|Sim"
+      ],
+      [
+        "Posição no mapa (referência)",
+        "text"
+      ],
+      [
+        "Disponibilidade",
+        "select:Disponível|Esgotado|Bloqueado"
+      ]
+    ],
+    "actions": [
+      [
+        "Configurar preços e lotes",
+        "admin-lotes"
+      ],
+      [
+        "Salvar setor",
+        "admin-setores"
+      ]
+    ]
+  },
+  {
+    "id": "seg-dashboard",
+    "role": "Segurança",
+    "title": "Controle de acesso",
+    "sub": "Apenas as funções autorizadas para este perfil.",
+    "kind": "custom",
+    "quick": [
+      [
+        "Validar ingresso",
+        "op-portaria"
+      ],
+      [
+        "Validar alojamento",
+        "op-alojamento"
+      ]
+    ]
+  },
+  {
+    "id": "caixa-dashboard",
+    "role": "Caixa do bar",
+    "title": "Caixa do bar",
+    "sub": "Apenas as funções autorizadas para este perfil.",
+    "kind": "custom",
+    "quick": [
+      [
+        "Vendas e caixa",
+        "op-caixa"
+      ],
+      [
+        "Validar retirada",
+        "op-retirada"
+      ],
+      [
+        "Nova venda",
+        "caixa-venda"
+      ]
+    ]
+  },
+  {
+    "id": "bar-dashboard",
+    "role": "Bartender",
+    "title": "Preparo do bar",
+    "sub": "Apenas as funções autorizadas para este perfil.",
+    "kind": "custom",
+    "quick": [
+      [
+        "Fila de preparo",
+        "op-bar"
+      ],
+      [
+        "Detalhe do pedido",
+        "op-pedido"
+      ],
+      [
+        "Confirmar entrega no balcão",
+        "bar-entrega"
+      ]
+    ]
+  },
+  {
+    "id": "garcom-dashboard",
+    "role": "Garçom",
+    "title": "Entregas do bar",
+    "sub": "Apenas as funções autorizadas para este perfil.",
+    "kind": "custom",
+    "quick": [
+      [
+        "Pedidos para entrega",
+        "op-garcom"
+      ],
+      [
+        "Confirmar entrega",
+        "garcom-entrega"
+      ]
+    ]
+  },
+  {
+    "id": "loja-dashboard",
+    "role": "Loja",
+    "title": "Operação da loja",
+    "sub": "Apenas as funções autorizadas para este perfil.",
+    "kind": "custom",
+    "quick": [
+      [
+        "Pedidos e expedição",
+        "loja-staff-pedidos"
+      ],
+      [
+        "Validar retirada",
+        "loja-staff-retirada"
+      ]
+    ]
+  },
+  {
+    "id": "op-monitor-seg",
+    "role": "Gerente operacional",
+    "title": "Supervisão da segurança",
+    "sub": "Acompanhe acessos e ocorrências, sem operar scanner.",
+    "kind": "custom"
+  },
+  {
+    "id": "op-monitor-bar",
+    "role": "Gerente operacional",
+    "title": "Supervisão do bar",
+    "sub": "Acompanhe preparo, caixa e entregas.",
+    "kind": "custom"
+  },
+  {
+    "id": "caixa-venda",
+    "role": "Caixa do bar",
+    "title": "Nova venda presencial",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "garcom-entrega",
+    "role": "Garçom",
+    "title": "Confirmar entrega",
+    "sub": "Escaneie o código do cliente e confira pedido e destinatário.",
+    "kind": "custom"
+  },
+  {
+    "id": "loja-staff-pedidos",
+    "role": "Loja",
+    "title": "Pedidos e expedição",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "loja-staff-retirada",
+    "role": "Loja",
+    "title": "Validar retirada",
+    "sub": "Somente pedidos da loja.",
+    "kind": "scan",
+    "scanType": "Pedido da loja",
+    "target": "loja-dashboard"
+  },
+  {
+    "id": "loja-produto",
+    "role": "Público e atleta",
+    "title": "Detalhes do produto",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "loja-carrinho",
+    "role": "Público e atleta",
+    "title": "Carrinho da loja",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "loja-checkout",
+    "role": "Público e atleta",
+    "title": "Finalizar compra",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "loja-confirmacao",
+    "role": "Público e atleta",
+    "title": "Pedido confirmado",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "loja-pedidos",
+    "role": "Público e atleta",
+    "title": "Meus pedidos da loja",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "bolao-criar",
+    "role": "Público e atleta",
+    "title": "Criar bolão",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "bolao-detalhe",
+    "role": "Público e atleta",
+    "title": "Detalhes do bolão",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "passaportes",
+    "role": "Público e atleta",
+    "title": "Pacotes de festas",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "passaporte-checkout",
+    "role": "Público e atleta",
+    "title": "Comprar passaporte",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "fac-bolao",
+    "role": "Faculdade",
+    "title": "Bolões da faculdade",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "fac-bolao-criar",
+    "role": "Faculdade",
+    "title": "Criar bolão da faculdade",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "fac-bolao-detalhe",
+    "role": "Faculdade",
+    "title": "Detalhes do bolão",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "admin-lotes",
+    "role": "Administrador",
+    "title": "Lotes e preços",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "admin-pacotes",
+    "role": "Administrador",
+    "title": "Pacotes e passaportes",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "admin-loja-pedidos",
+    "role": "Administrador",
+    "title": "Pedidos da loja",
+    "sub": "",
+    "kind": "custom"
+  },
+  {
+    "id": "admin-operacoes",
+    "role": "Administrador",
+    "title": "Central de operações",
+    "sub": "Acesso máximo: execute ou acompanhe qualquer função.",
+    "kind": "custom"
+  },
+  {
+    "id": "admin-cortesia-bebida",
+    "role": "Administrador",
+    "title": "Emitir cortesia de bebida",
+    "sub": "Emissão individual vinculada à conta, edição e bar.",
+    "kind": "custom"
+  },
+  {
+    "id": "admin-operacao-historico",
+    "role": "Administrador",
+    "title": "Histórico de operações",
+    "sub": "Registro demonstrativo de acessos, entregas e cortesias.",
+    "kind": "custom"
+  },
+  {
+    "id": "bar-entrega",
+    "role": "Bartender",
+    "title": "Confirmar entrega no balcão",
+    "sub": "Escaneie o código do cliente antes de entregar.",
+    "kind": "custom"
+  },
+  {
+    "id": "beneficios-cortesias",
+    "role": "Público e atleta",
+    "title": "Minhas cortesias e códigos",
+    "sub": "Apresente o código do pedido ou benefício correspondente.",
+    "kind": "custom"
+  }
+]

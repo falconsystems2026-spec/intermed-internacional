@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Intermed Internacional · Demonstração",
+  "short_name": "Intermed",
+  "description": "Protótipo navegável do Intermed Internacional com dados fictícios.",
+  "lang": "pt-BR",
+  "start_url": "./index.html#login",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "categories": ["sports", "events"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
