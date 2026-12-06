@@ -4,7 +4,7 @@ Protótipo navegável e instalável (PWA) da plataforma Intermed Internacional, 
 É um **ambiente de demonstração**: todos os dados são fictícios, não há pagamentos, apostas, bolões pagos nem coleta de dados pessoais.
 
 ## Como acessar
-1. Abra o endereço público (Vercel) em qualquer navegador, inclusive janela anônima.
+1. Abra **https://falconsystems2026-spec.github.io/intermed-internacional/** em qualquer navegador, inclusive janela anônima.
 2. Clique em **Entrar** e escolha um dos 13 perfis de demonstração. Não é preciso digitar e-mail ou senha.
 3. Para trocar de perfil, use **⇄ Trocar perfil de demonstração** no menu (o estado simulado da sessão é mantido).
 
@@ -39,9 +39,9 @@ vercel.json           Cabeçalhos de hospedagem (service worker, manifesto, noin
 ```
 
 ## Publicação
-Site estático, sem etapa de build. O repositório está conectado à Vercel: cada `git push` na branch `main` publica automaticamente no mesmo endereço.
+Site estático, sem etapa de build, hospedado gratuitamente no GitHub Pages: cada `git push` na branch `main` publica automaticamente no mesmo endereço (leva cerca de 1 minuto). O `vercel.json` já está pronto caso o projeto seja ligado à Vercel depois.
 
 Para testar localmente: `python3 -m http.server 8080` dentro desta pasta e abrir `http://localhost:8080`.
 
 ## Próximos passos (produção)
-Ver [docs/BACKEND.md](docs/BACKEND.md).
+Ver [docs/BACKEND.md](docs/BACKEND.md) e o [relatório de testes](docs/RELATORIO_TESTES.md).
